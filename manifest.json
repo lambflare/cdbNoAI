@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "ContentDB AI blocker",
+    "version": "1.0",
+
+    "description": "Blocks AI packages on Luanti ContentDB.",
+
+    "icons": {
+        "48": "icons/luantinoai.svg",
+        "96": "icons/luantinoai.svg"
+    },
+
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "luantinoai@lambflare.developer",
+            "data_collection_permissions": {
+                "required": ["none"]
+            }
+        }
+    },
+
+    "permissions": [
+        "declarativeNetRequest",
+        "storage"
+    ],
+
+    "host_permissions": [
+        "*://content.luanti.org/*"
+    ],
+
+    "action": {
+        "default_title": "Toggle strictness"
+    },
+
+    "background": {
+        "scripts": ["background.js"]
+    }
+}
